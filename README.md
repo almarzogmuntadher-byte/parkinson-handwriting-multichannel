@@ -15,6 +15,23 @@ the environment variables `PD_CSV` and `PD_EXTERNAL_CSV`.
 ## Dataset statistics
     python pd_data_report.py
 
+## Datasets
+
+### Training and internal evaluation
+[Parkinson's Disease Augmented Data of Handdrawings](https://www.kaggle.com/datasets/banilkumar20phd7071/handwritten-parkinsons-disease-augmented-data)
+(3,264 augmented images: 1,632 healthy, 1,632 patient)
+
+![Samples from the training dataset](data/samples_primary.png)
+
+### External test
+[NewHandPD (Kaggle copy)](https://www.kaggle.com/datasets/rajraunakkumar3301/newhandpd),
+originally published by [UNESP](https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd)
+
+![Samples from NewHandPD](data/samples_external.png)
+
+The sample images belong to the respective dataset authors and are not covered
+by this repository's code licence.
+
 ## Files
 - `pd_model_zoo_and_innovations.py`: channels, datasets, architectures, training loop
 - `pd_channels_vs_attention_experiment.py`: experiment configurations
