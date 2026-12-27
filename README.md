@@ -21,3 +21,21 @@ the environment variables `PD_CSV` and `PD_EXTERNAL_CSV`.
 - `pd_multiseed_train.py`: multi-seed training and prediction export
 - `pd_multiseed_analysis.py`: metrics, statistical tests, figures
 - `results/`: per-run log (model, seed, accuracy, time)
+
+## Results: external test (NewHandPD)
+
+Accuracy (%), mean ± SD over 3 seeds.
+
+| Configuration | ResNet-18 | ResNet-34 |
+|---|---|---|
+| Baseline (RGB) | 48.41 ± 0.89 | 61.48 ± 8.58 |
+| MorphChannels | 69.63 ± 1.36 | **70.41 ± 0.26** |
+| MorphChannels + MSA | 62.59 ± 6.95 | 67.56 ± 2.19 |
+| MSA only | 50.08 ± 1.81 | 49.97 ± 1.71 |
+| GradientChannels | 55.61 ± 1.48 | 58.62 ± 3.60 |
+| GradientChannels + MSA | 57.68 ± 2.23 | 57.79 ± 4.64 |
+
+### Confusion matrices
+![ResNet-18](results/ResNet18_mean_grid.png)
+
+![ResNet-34](results/ResNet34_mean_grid.png)
